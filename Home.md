@@ -70,8 +70,10 @@
          ./run_caffe2.py -m $modelname -p calibration_folder  -v label_file  -b "batchsize"  -w 5  -int8
 
 ##11. parse the result, the output of both fp32 and int8 model looks like below,
+```        
         Images per second: 352.1690776042
         Total computing time: 3.6346178055 seconds
         Total image processing time: 12.1027922630 seconds
         Total model loading time: 5.2039198875 seconds
         Total images: 1280
+```
